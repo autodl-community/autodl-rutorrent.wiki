@@ -2,6 +2,24 @@ This is a fork of the original [ruTorrent plugin](https://code.google.com/p/ruto
 
 ## Installation
 
+The ruTorrent plugin has the following PHP dependencies:
+* json
+* sockets
+* xml
+
+You can test for the presence of those modules by executing the following command. If you get no output then they're installed:
+
+	for module in json xml sockets; do php -m|grep -wq $module || echo "Missing module: $module"; done
+
+Use your package manager to install them unless they're already installed. You may need to edit your php.ini file by adding this:
+
+	extension=sockets.so
+	extension=json.so
+	extension=xml.so
+
+
+Don't forget to restart your web server if you make any changes to php.ini.
+
 Navigate to the ruTorrent plugin directory. If using the official version of the ruTorrent plugin, remove the autodl-irssi directory found there.
 
 ```text
