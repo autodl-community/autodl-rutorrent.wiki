@@ -24,7 +24,13 @@ Navigate to the ruTorrent plugin directory. If using the official version of the
 
 ```text
 sudo git clone https://github.com/autodl-community/autodl-rutorrent.git autodl-irssi
-sudo cp autodl-irssi/_conf.php autodl-irssi/conf.php
+
+-- or --
+
+Download and unzip a [release archive](https://github.com/autodl-community/autodl-rutorrent/releases).
+
+-- then --
+
 sudo chown -R www-data:www-data autodl-irssi
 ```
 
