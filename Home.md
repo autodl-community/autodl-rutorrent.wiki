@@ -40,7 +40,10 @@ For users without root access that can customize ruTorrent (some shared seedboxe
 
 ```text
 git clone https://github.com/autodl-community/autodl-rutorrent.git autodl-irssi
-cp autodl-irssi/_conf.php autodl-irssi/conf.php
+
+-- or --
+
+Download and unzip a [release archive](https://github.com/autodl-community/autodl-rutorrent/releases).
 ```
 
 Now edit conf.php to include your gui-server port and password from config. It should look similar to:
